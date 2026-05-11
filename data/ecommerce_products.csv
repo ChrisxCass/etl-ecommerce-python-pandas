@@ -1,0 +1,22 @@
+product_id,sku,product_name,description,category_id,brand_id,supplier_id,price,cost,weight_kg,is_active,created_at,updated_at
+1,SKU-000001,Mega Herramienta 1 ,Descripción detallada del producto 1,2,5,3,470.52,188.21,33.1,true,2023-03-29,2025-11-13
+2,SKU-000002,Básico Set 2,Descripción detallada del producto 2,4,3,2,367.25,235.04,46.7,true,2022/03/02,2025-06-24
+3,SKU-000003,Básico Producto 3,Descripción detallada del producto 3,5,4,1,-58.85,26.48,49.3,true,2022-08-16,2024-11-28
+4,SKU-000004,Básico Equipo 4,Descripción detallada del producto 4,2,15,5,196.25,131.49,,true,2023-02-17,2024-11-07
+5,SKU-000005,Ultra Producto 5,Descripción detallada del producto 5,9,4,7,364.89,400.00,23.3,true,2022-09-29,2025-01-05
+6,SKU-000006,Básico Producto 6,Descripción detallada del producto 6,8,NULL,4,286.89,166.4,20,true,2023-03-31,2025-05-22
+7,SKU-000007,Elite Dispositivo 7,Descripción detallada del producto 7,6,1,1,420.33,243.79,34.1,TRUE,2022-07-14,2024-08-09
+8,SKU-000008,Smart Set 8,Descripción detallada del producto 8,2,1,3,213.82,98.36,3.4,false,2023-08-31,2024-07-18
+9,SKU-000009,Elite Set 9,Descripción detallada del producto 9,2,8,6,317.42,130.14,34.1,true,2022-03-07,2026-04-03
+10,SKU-000010,Ultra Pack 10,Descripción detallada del producto 10,2,15,7,0,169.57,29.4,true,2023-06-17,2025-03-12
+11,SKU-000011,Ultra Kit 11,Descripción detallada del producto 11,3,9,1,392.85,196.43,43,true,2022-11-22,2024-01-03
+12,SKU-000012,Super Gadget 12,Descripción detallada del producto 12,2,15,7,197.39,100.67,30.6,yes,2023-05-29,2024-09-15
+13,SKU-000013,Max Set 13,Descripción detallada del producto 13,4,12,1,363.48,254.44,26.1,true,2022-01-16,2025-11-09
+14,SKU-000014,Mega Widget 14,Descripción detallada del producto 14,9,8,2,183.52,104.61,43.5,true,2023-01-04,2024-12-21
+15,SKU-000015,Mega Herramienta 1,Descripción detallada del producto 15,7,11,6,63.78,26.15,28.3,true,2023-08-18,2025-09-05
+16,SKU-000016,Básico Producto 16,Descripción detallada del producto 16,7,3,5,58.32,32.66,13.1,true,2022-07-09,2027-01-30
+17,SKU-000017,Elite Herramienta 17,Descripción detallada del producto 17,10,6,6,98.59,68.03,28.5,false,2023-06-20,2024-04-27
+18,SKU-000018,Básico Pack 18,Descripción detallada del producto 18,5,15,4,56.71,27.22,25.2,true,2022-06-16,2025-06-22
+19,SKU-000019,Ultra Pack 19,Descripción detallada del producto 19,3,8,5,420.6,235.54,29.2,false,2023-10-02,2026-02-10
+20,SKU-000020,Super Artículo 20,Descripción detallada del producto 20,10,10,6,217.48,132.66,47.5,true,2023-08-29,2024-10-26
+20,SKU-000020,Super Artículo 20,Duplicado intencional para pruebas,10,10,6,217.48,132.66,47.5,true,2023-08-29,2024-10-26

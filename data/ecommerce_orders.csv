@@ -1,0 +1,102 @@
+order_id,order_number,customer_id,order_date,status,subtotal,discount_percent,shipping_cost,tax_amount,total_amount,payment_method,shipping_method,promotion_id,notes
+1,ORD-20250203-00001,15,2025-02-03,pendiente,2236.81,2,380,469.73,3041.8,cash_on_delivery,pickup,6,
+2,ORD-20230416-00002,27,2023-04-16,enviado,2427.76,10,260,509.83,2954.81,cash_on_delivery,express,,
+3,ORD-20230113-00003,25,2023-01-13,pendiente,3113.5,18,80,653.84,3286.91,cash_on_delivery,pickup,,
+4,ORD-20241118-00004,6,2024-11-18,pendiente,578.39,6,210,121.46,875.15,bank_transfer,same_day,,
+2,ORD-20230416-00002,27,2023-04-16,enviado,2427.76,10,260,509.83,2954.81,cash_on_delivery,express,,
+5,ORD-20240316-00005,25,2024-03-16,procesando,6556.65,17,200,1376.9,7018.92,paypal,express,,Nota del cliente: Entregar por la tarde
+6,ORD-20230410-00006,12,2023-04-10,enviado,1039.57,18,210,218.31,1280.76,bank_transfer,pickup,6,
+1,ORD-20250203-00001,15,2025-02-03,pendiente,2236.81,2,380,469.73,3041.8,cash_on_delivery,pickup,6,
+8,ORD-20230523-00008,27,2023-05-23,enviado,2596.74,16,30,545.32,2756.58,bank_transfer,same_day,,Nota del cliente: Envolver para regalo
+9,ORD-20250210-00009,27,2025-02-10,procesando,5086.7,5,160,1068.21,6060.58,debit_card,same_day,,
+10,ORD-20250817-00010,27,2025-08-17,enviado,750.27,8,190,157.56,1037.81,debit_card,pickup,,Nota del cliente: Llamar antes
+11,ORD-20230126-00011,7,2023-01-26,cancelado,2430.28,14,360,510.36,2960.4,debit_card,express,,
+12,ORD-20240520-00012,3,2024-05-20,cancelado,2456.25,14,200,515.81,2828.19,credit_card,express,3,
+13,ORD-20250531-00013,32,2025-05-31,enviado,1298.64,16,50,272.71,1413.57,debit_card,same_day,,
+14,ORD-20250217-00014,2,2025-02-17,procesando,217.48,4,370,45.67,624.45,debit_card,express,,
+15,ORD-20260121-00015,32,2026-01-21,procesando,217.48,15,370,45.67,600.53,debit_card,express,1,
+16,ORD-20241126-00016,26,2024-11-26,entregado,917.6,13,350,192.7,1341.01,debit_card,same_day,,
+17,ORD-20240703-00017,26,2024-07-03,enviado,2711.6,0,470,569.44,3751.04,debit_card,pickup,,
+18,ORD-20230202-00018,26,2023-02-02,entregado,1575.7,0,430,330.9,2336.6,cash_on_delivery,pickup,,
+19,ORD-20231106-00019,26,2023-11-06,entregado,1386.4,20,250,291.14,1650.26,credit_card,same_day,,
+20,ORD-20250429-00020,25,2025-04-29,procesando,4222.32,8,360,886.69,5131.22,debit_card,express,,Nota del cliente: Envolver para regalo
+21,ORD-20251101-00021,10,2025-11-01,entregado,2300.76,8,410,483.16,3009.86,credit_card,express,,
+22,ORD-20260321-00022,28,2026-03-21,entregado,1057.68,17,70,222.11,1169.98,credit_card,express,,
+23,ORD-20241125-00023,18,2024-11-25,cancelado,2613.59,10,350,548.85,3251.08,credit_card,standard,,
+24,ORD-20250921-00024,24,2025-09-21,cancelado,683.79,12,280,143.6,1025.34,paypal,pickup,,
+25,ORD-20260325-00025,30,2026-03-25,enviado,2313.02,3,230,485.73,2959.36,paypal,standard,,
+26,ORD-20251014-00026,3,2025-10-14,entregado,286.89,17,160,60.25,458.37,debit_card,standard,,Nota del cliente: Dejar en portería
+27,ORD-20230415-00027,29,2023-04-15,enviado,1988.28,5,310,417.54,2616.41,bank_transfer,express,,
+28,ORD-20251221-00028,18,2025-12-21,cancelado,1595.17,15,140,334.99,1830.88,bank_transfer,express,,Nota del cliente: Llamar antes
+29,ORD-20260218-00029,28,2026-02-18,enviado,2114.24,5,140,443.99,2592.52,bank_transfer,pickup,4,
+30,ORD-20240716-00030,34,2024-07-16,entregado,2258.5,8,330,474.29,2882.11,debit_card,pickup,,Nota del cliente: Envolver para regalo
+31,ORD-20240322-00031,24,2024-03-22,cancelado,1434.45,3,90,301.23,1782.65,bank_transfer,standard,,
+32,ORD-20230302-00032,25,2023-03-02,enviado,2371.87,4,220,498.09,2995.09,debit_card,same_day,,
+33,ORD-20230826-00033,9,2023-08-26,procesando,5923.68,19,220,1243.97,6262.15,paypal,express,3,
+34,ORD-20240730-00034,33,2024-07-30,cancelado,2865.8,1,230,601.82,3668.96,debit_card,pickup,,Nota del cliente: Envolver para regalo
+35,ORD-20240227-00035,18,2024-02-27,pendiente,2175.85,4,180,456.93,2725.75,cash_on_delivery,pickup,,
+36,ORD-20240605-00036,19,2024-06-05,procesando,2229.2,14,200,468.13,2585.24,cash_on_delivery,pickup,,
+37,ORD-20250204-00037,29,2025-02-04,procesando,5722.2,5,50,1201.66,6687.75,cash_on_delivery,same_day,,
+38,ORD-20240922-00038,18,2024-09-22,cancelado,4010.5,1,350,842.21,5162.61,bank_transfer,standard,3,
+39,ORD-20250616-00039,10,2025-06-16,pendiente,3965.42,15,130,832.74,4333.35,bank_transfer,same_day,,
+40,ORD-20250307-00040,1,2025-03-07,procesando,3847,14,70,807.87,4186.29,debit_card,standard,,
+41,ORD-20231231-00041,19,2023-12-31,procesando,1882.08,7,350,395.24,2495.57,credit_card,standard,,Nota del cliente: Envolver para regalo
+42,ORD-20240625-00042,33,2024-06-25,enviado,1269.68,11,360,266.63,1756.65,debit_card,same_day,,
+43,ORD-20260508-00043,22,2026-05-08,enviado,2127.85,2,20,446.85,2552.14,credit_card,same_day,,Nota del cliente: Envolver para regalo
+44,ORD-20250328-00044,14,2025-03-28,cancelado,4624.57,14,30,971.16,4978.29,debit_card,standard,4,
+45,ORD-20250207-00045,23,2025-02-07,enviado,1420.54,12,160,298.31,1708.39,credit_card,same_day,,
+46,ORD-20250828-00046,11,2025-08-28,pendiente,716.22,0,280,150.41,1146.63,paypal,standard,,
+47,ORD-20230919-00047,15,2023-09-19,enviado,3440.58,19,120,722.52,3629.39,bank_transfer,standard,2,
+48,ORD-20240422-00048,23,2024-04-22,pendiente,567.46,12,230,119.17,848.53,cash_on_delivery,pickup,4,
+49,ORD-20230612-00049,22,2023-06-12,procesando,3876.98,9,380,814.17,4722.22,bank_transfer,pickup,,Nota del cliente: Llamar antes
+50,ORD-20260508-00050,22,2026-05-08,procesando,113.42,13,240,23.82,362.5,credit_card,express,2,
+51,ORD-20241203-00051,12,2024-12-03,enviado,3666.26,14,440,769.91,4362.89,paypal,express,,
+52,ORD-20240629-00052,26,2024-06-29,cancelado,3268.69,5,60,686.42,3851.68,paypal,pickup,7,
+53,ORD-20230405-00053,20,2023-04-05,enviado,6057.31,0,300,1272.04,7629.35,bank_transfer,standard,,
+54,ORD-20250711-00054,4,2025-07-11,entregado,5089.69,2,90,1068.83,6146.73,bank_transfer,express,6,Nota del cliente: Envolver para regalo
+55,ORD-20251011-00055,16,2025-10-11,procesando,2211.76,14,200,464.47,2566.58,paypal,pickup,5,Nota del cliente: Llamar antes
+56,ORD-20260123-00056,29,2026-01-23,cancelado,1090.21,10,300,228.94,1510.13,paypal,express,,Nota del cliente: Envolver para regalo
+57,ORD-20230128-00057,13,2023-01-28,cancelado,3316.48,15,70,696.46,3585.47,credit_card,standard,,
+58,ORD-20260428-00058,30,2026-04-28,cancelado,197.18,11,230,41.41,446.9,debit_card,pickup,,
+59,ORD-20251208-00059,26,2025-12-08,pendiente,1276.2,9,70,268,1499.34,bank_transfer,pickup,9,
+60,ORD-20241110-00060,5,2024-11-10,enviado,2152.6,19,0,452.05,2195.66,paypal,same_day,,
+61,ORD-20240825-00061,10,2024-08-25,procesando,127.56,10,200,26.79,341.59,bank_transfer,express,2,
+62,ORD-20240628-00062,13,2024-06-28,entregado,1414.59,19,460,297.06,1902.88,paypal,express,9,
+63,ORD-20251002-00063,32,2025-10-02,enviado,1609.3,17,160,337.95,1833.67,debit_card,express,,
+64,ORD-20240622-00064,8,2024-06-22,cancelado,1410.55,2,20,296.22,1698.56,bank_transfer,same_day,,
+65,ORD-20260402-00065,1,2026-04-02,pendiente,1374.88,2,110,288.72,1746.1,paypal,pickup,8,
+66,ORD-20250810-00066,18,2025-08-10,pendiente,5333.74,18,440,1120.09,5933.76,debit_card,same_day,,
+67,ORD-20250213-00067,24,2025-02-13,procesando,5913.75,5,340,1241.89,7199.95,credit_card,same_day,,
+68,ORD-20260409-00068,8,2026-04-09,entregado,5139.3,7,20,1079.25,5878.8,bank_transfer,pickup,,
+69,ORD-20251126-00069,33,2025-11-26,enviado,4428.58,17,310,930,4915.72,paypal,express,,
+70,ORD-20230414-00070,9,2023-04-14,procesando,2598.92,11,0,545.77,2858.81,debit_card,pickup,,
+71,ORD-20260418-00071,19,2026-04-18,enviado,7309.29,16,50,1534.95,7724.75,debit_card,express,,Nota del cliente: Llamar antes
+72,ORD-20230727-00072,7,2023-07-27,cancelado,4373.1,14,30,918.35,4709.22,cash_on_delivery,same_day,,
+73,ORD-20260506-00073,7,2026-05-06,enviado,2098.52,14,360,440.69,2605.42,bank_transfer,pickup,,
+74,ORD-20240126-00074,22,2024-01-26,cancelado,3346.95,2,300,702.86,4282.87,bank_transfer,express,,
+75,ORD-20251011-00075,7,2025-10-11,cancelado,2932.87,2,340,615.9,3830.11,cash_on_delivery,same_day,,Nota del cliente: Entregar por la tarde
+76,ORD-20251102-00076,32,2025-11-02,pendiente,4865.25,7,410,1021.7,5956.38,paypal,pickup,,
+77,ORD-20241230-00077,29,2024-12-30,entregado,5386.93,2,30,1131.26,6440.45,bank_transfer,same_day,,
+78,ORD-20240818-00078,21,2024-08-18,procesando,2327.56,20,480,488.79,2830.84,bank_transfer,pickup,,
+79,ORD-20250525-00079,19,2025-05-25,enviado,443.63,6,80,93.16,590.17,paypal,standard,,
+80,ORD-20250702-00080,20,2025-07-02,pendiente,1328.13,13,250,278.91,1684.38,cash_on_delivery,same_day,4,
+81,ORD-20240315-00081,9,2024-03-15,procesando,1575.7,17,170,330.9,1808.73,paypal,express,,
+82,ORD-20241114-00082,24,2024-11-14,pendiente,1879.89,8,210,394.78,2334.28,paypal,pickup,,
+83,ORD-20230204-00083,13,2023-02-04,pendiente,5010.4,17,430,1052.18,5640.81,bank_transfer,pickup,8,
+84,ORD-20240808-00084,24,2024-08-08,cancelado,330.46,17,110,69.4,453.68,credit_card,express,,
+85,ORD-20250615-00085,8,2025-06-15,pendiente,2354.72,15,350,494.49,2846,credit_card,pickup,,
+86,ORD-20240101-00086,1,2024-01-01,cancelado,446.46,6,190,93.76,703.43,credit_card,pickup,1,
+87,ORD-20250826-00087,6,2025-08-26,pendiente,1823.5,7,120,382.94,2198.8,paypal,express,,
+88,ORD-20260125-00088,4,2026-01-25,cancelado,821.67,15,0,172.55,870.97,paypal,same_day,,
+89,ORD-20231219-00089,10,2023-12-19,cancelado,2545.77,7,390,534.61,3292.18,bank_transfer,same_day,,Nota del cliente: Dejar en portería
+90,ORD-20230421-00090,10,2023-04-21,pendiente,3856.81,7,460,809.93,4856.76,credit_card,standard,,
+91,ORD-20230420-00091,24,2023-04-20,pendiente,2178.59,4,370,457.5,2918.95,bank_transfer,express,,
+92,ORD-20240305-00092,11,2024-03-05,entregado,4279.63,9,40,898.72,4833.18,debit_card,standard,,
+93,ORD-20240310-00093,24,2024-03-10,entregado,3019.25,8,410,634.04,3821.75,credit_card,same_day,,
+94,ORD-20240229-00094,18,2024-02-29,cancelado,2026.53,0,290,425.57,2742.1,credit_card,pickup,,Nota del cliente: Envolver para regalo
+95,ORD-20240718-00095,26,2024-07-18,enviado,434.96,13,70,91.34,539.76,cash_on_delivery,pickup,,
+96,ORD-20240309-00096,16,2024-03-09,enviado,392.5,10,380,82.43,815.68,paypal,same_day,,Nota del cliente: Envolver para regalo
+97,ORD-20251030-00097,31,2025-10-30,procesando,1661.29,9,0,348.87,1860.64,cash_on_delivery,standard,,
+98,ORD-20240630-00098,22,2024-06-30,enviado,1785.69,6,90,374.99,2143.54,cash_on_delivery,standard,,
+99,ORD-20260218-00099,1,2026-02-18,pendiente,1491.38,10,190,313.19,1845.43,cash_on_delivery,pickup,1,
+100,ORD-20241006-00100,,2024-10-06,pendiente,2645.79,1,320,555.62,3494.95,paypal,express,,
